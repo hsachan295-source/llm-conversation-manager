@@ -4,7 +4,7 @@ An interactive, command-line chat application built using **LangChain** that man
 
 ---
 
-## 📊 Program Flow & I/O Block Diagram
+## Program Flow & I/O Block Diagram
 
 The diagram below illustrates the detailed execution sequence, input/output boundaries, and memory state flow of the application.
 
@@ -19,7 +19,7 @@ graph TD
     %% Workflow Nodes
     Start([Start Application]) --> LoadEnv[Load environment variables via python-dotenv]
     LoadEnv --> InitModels[Initialize LLM Models:<br/>1. ChatGoogleGenerativeAI<br/>2. ChatMistralAI]
-    InitModels --> InitState[Initialize Conversation History list: messages = []]
+    InitModels --> InitState["Initialize Conversation History list: messages = []"]
     
     InitState --> LoopStart{CLI Loop Active}
     
@@ -54,7 +54,7 @@ graph TD
 
 ---
 
-## 🛠️ Features
+## Features
 
 * **Context Retention:** Conversation history is maintained using LangChain's structural message representations (`HumanMessage`, `AIMessage`).
 * **Multi-Model Support:** Configured for both Google Gemini (`gemini-3.5-flash`) and Mistral (`mistral-small-latest`).
@@ -62,7 +62,7 @@ graph TD
 
 ---
 
-## ⚙️ Prerequisites & Setup
+## Prerequisites & Setup
 
 ### 1. Clone or Move files into Directory
 Ensure the directory structure matches the repository layout:
@@ -98,7 +98,7 @@ pip install python-dotenv langchain-google-genai langchain-mistralai langchain
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 Execute the main Python script:
 ```bash
